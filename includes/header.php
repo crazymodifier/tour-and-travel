@@ -8,7 +8,7 @@ require './config.php'; ?>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-    <link rel="stylesheet" href="assets/css/style.min.css">
+    <link rel="stylesheet" href="<?php echo SITE_URL; ?>assets/css/style.min.css">
 </head>
 <body>
     <header class="bg-light">
@@ -52,7 +52,8 @@ require './config.php'; ?>
                         <span aria-hidden="true">&times;</span>
                       </button>
                     </div>
-                    <form action="/login.php" method="post">
+                    <form action="actions/login.php" method="post">
+                      <input type="hidden" name="action" value="login">
                       <div class="modal-body">
                         <div class="form-group">
                           <label for="loginEmail">Email</label>
